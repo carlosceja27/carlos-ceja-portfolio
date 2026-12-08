@@ -7,7 +7,7 @@ Three layers: **primitives** (the only place hex values live) → **semantic tok
 |---|---|---|---|
 | --color-bg | gray-25 #f7f8fb | night-950 #0c0f15 | page |
 | --color-surface | #fff | #141923 | panels |
-| --color-surface-raised | #fff | #19202d | cards, resume btn |
+| --color-surface-raised | #fff | #19202d | cards, header CTA btn |
 | --color-surface-subtle / -hover | #f1f3f8 / #e6ebf3 | #1c2331 / #273246 | chips, btn hover |
 | --color-border / -subtle | #d5d9e2 / #e4e7ef | #283142 / #202838 | decorative dividers |
 | --color-border-control | #8790a2 (3.2:1) | #6b778c (3.9:1) | edges of interactive controls |
@@ -39,4 +39,4 @@ Fonts: --font-display (Kantumruy Pro) for headings, --font-body (Inter).
 --dur-fast .15s · --dur-base .2s · --dur-slow .3s · --ease · --ease-out cubic-bezier(.22,1,.36,1). `prefers-reduced-motion` disables transforms and transitions.
 
 ## Components
-.contact-chip(.is-primary), .filter-chip(.is-active)+.chip-count, .card (+ .thumb-wrap/.thumb-video/.play-hint/.is-playing), .pills li(.is-extra/.is-highlighted)+.pills-more, .repo-btn, .btn/.btn-disabled, .status-note, details.reflection, .exp-band/.exp-metric, .theme-toggle, .btn-resume.
+.contact-chip(.is-primary), .filter-chip(.is-active)+.chip-count, .card (+ .thumb-wrap/.thumb-video/.play-hint/.is-playing), .pills li(.is-extra/.is-highlighted)+.pills-more, .repo-btn, .btn/.btn-disabled, .status-note, details.reflection, .exp-band/.exp-metric, .theme-toggle, .btn-cta.

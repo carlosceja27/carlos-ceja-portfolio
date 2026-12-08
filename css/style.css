@@ -273,7 +273,7 @@ abbr[title] { text-decoration: none; cursor: help; }
 .theme-toggle:hover { border-color: var(--color-accent); }
 html[data-theme="light"] .icon-sun { display: none; }
 html[data-theme="dark"] .icon-moon { display: none; }
-.site-header .btn-resume {
+.site-header .btn-cta {
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
@@ -285,7 +285,7 @@ html[data-theme="dark"] .icon-moon { display: none; }
   font-weight: var(--fw-semibold);
   font-size: var(--fs-sm);
 }
-.site-header .btn-resume:hover { border-color: var(--color-accent); text-decoration: none; }
+.site-header .btn-cta:hover { border-color: var(--color-accent); text-decoration: none; }
 
 /* ==========================================================================
    Hero
@@ -429,6 +429,8 @@ main h2 { font-size: var(--fs-2xl); margin-bottom: var(--space-4); }
 .reflection p { margin: 0 0 var(--space-4); line-height: var(--lh-relaxed); text-wrap: pretty; }
 .reflection p:last-child { margin-bottom: 0; }
 .reflection strong { color: var(--color-text); }
+.reflection .refl-lead { font: var(--fw-bold) var(--fs-lg)/var(--lh-snug) var(--font-display); color: var(--color-text); }
+.reflection .refl-cta { margin-top: var(--space-6); }
 
 /* ==========================================================================
    Filter bar
